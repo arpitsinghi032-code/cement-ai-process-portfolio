@@ -1,13 +1,13 @@
 
-# Power Prediction
+# Predictive Maintenance
 
 This project applies Machine Learning to cement process optimization.
 
 ## Data Inputs
-feed_rate_tph, separator_rpm, mill_temp_c, airflow, circulating_load_pct
+vibration, bearing_temp_c, motor_current_a, lube_pressure_bar, noise_db
 
 ## Target
-mill_power_kwh
+failure_risk
 
 ## Benefit
 Supports process optimization and digital decision-making in cement plant operation.
